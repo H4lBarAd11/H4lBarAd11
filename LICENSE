@@ -16,9 +16,12 @@ WHAT YOU MAY NOT DO without the author's written permission. Copy, modify, publi
 distribute, sublicense or sell any of it, in whole or in part; use it as, or in, your
 own branding; or use it to suggest that the author made or endorses something.
 
-NOT THE AUTHOR'S TO RESERVE. The DM Sans typeface used in the banner has its own
-licence, the SIL Open Font License 1.1 (https://openfontlicense.org). The Greek verse
-in the README is by Alcaeus and is in the public domain.
+NOT THE AUTHOR'S TO RESERVE.
+
+  - The DM Sans typeface used in the banner has its own licence, the SIL Open Font
+    License 1.1 (https://openfontlicense.org).
+  - The Greek verse in the README is in the public domain: Alcaeus, fr. 346.1 Voigt
+    (= 346 Lobel-Page), quoted by Athenaeus, Deipnosophistae 10.430d and 11.481a.
 
 This file covers this repository only. The author's other projects carry their own
 licences.

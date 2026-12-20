@@ -15,6 +15,5 @@
 </p>
 
 <p align="center">
-  <em>πώνωμεν· τί τὰ λύχν' ὀμμένομεν; δάκτυλος ἀμέρα·</em><br>
-  <sub>Alcaeus, fr. 346.1 Voigt (= 346 Lobel–Page), in Athenaeus, <em>Deipnosophistae</em> 10.430d and 11.481a</sub>
+  <em>πώνωμεν· τί τὰ λύχν' ὀμμένομεν; δάκτυλος ἀμέρα·</em>
 </p>
