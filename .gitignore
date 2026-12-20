@@ -1,0 +1,8 @@
+# Claude Code
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+
+# Editor and system
+.idea/
+.DS_Store

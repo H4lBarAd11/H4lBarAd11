@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="banner.svg" alt="H4lBarAd" width="100%">
+  <img src="banner.png" alt="H4lBarAd" width="100%">
+</p>
+
+<p align="center">
+  <strong>Riccardo Nevoso</strong> · <a href="https://orcid.org/0009-0004-6342-3120">ORCID 0009-0004-6342-3120</a>
 </p>
 
 <p align="center">
